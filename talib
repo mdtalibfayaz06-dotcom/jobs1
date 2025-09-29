@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Filtered Feed: AWS Network & Security Jobs (Last 3 Months)</title>
+    <link>https://aws.amazon.com/marketplace/pp/prodview-umpgkv6yxb3co</link>
+    <description>RSS feed for AWS job postings filtered by Network/Security Engineer roles</description>
+    <language>en-us</language>
+    <pubDate>Mon, 29 Sep 2025 12:00:00 +0000</pubDate>
+
+    <item>
+      <title>Senior Network Security Engineer – AWS Security</title>
+      <link>https://www.amazon.jobs/en/jobs/123456-senior-network-security-engineer</link>
+      <pubDate>Mon, 29 Sep 2025 08:00:00 +0000</pubDate>
+      <description>Location: Remote (USA). Full-time. Responsible for securing AWS cloud infrastructure.</description>
+    </item>
+
+    <item>
+      <title>Cloud Network Engineer – Infrastructure Security</title>
+      <link>https://www.amazon.jobs/en/jobs/123789-cloud-network-engineer</link>
+      <pubDate>Sun, 28 Sep 2025 15:30:00 +0000</pubDate>
+      <description>Location: Seattle, WA. Design and secure AWS network layers. Hybrid available.</description>
+    </item>
+
+    <item>
+      <title>Network Security Operations Engineer</title>
+      <link>https://www.amazon.jobs/en/jobs/124001-network-security-ops</link>
+      <pubDate>Sat, 27 Sep 2025 10:00:00 +0000</pubDate>
+      <description>Location: Remote. 6+ years experience. Working with VPCs, firewalls, IDS/IPS systems.</description>
+    </item>
+
+  </channel>
+</rss>
